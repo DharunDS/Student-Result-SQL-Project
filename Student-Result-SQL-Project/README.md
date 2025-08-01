@@ -1,0 +1,1 @@
+# Student Result SQL ProjectThis project includes 3 tables:- Students- Subjects- MarksIt shows how to use JOINs in SQL to combine data from multiple tables.## SQL Commands Used:- CREATE TABLE- INSERT- SELECT- JOIN
